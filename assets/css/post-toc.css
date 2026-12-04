@@ -1,0 +1,72 @@
+.post-toc[hidden] {
+  display: none;
+}
+
+.post-toc {
+  margin: 0 auto 1.5rem;
+  padding: 0 15px;
+  max-width: 720px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.9rem;
+}
+
+.post-toc details {
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.post-toc summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.post-toc nav {
+  max-height: 55vh;
+  overflow-y: auto;
+  margin-top: 0.5rem;
+}
+
+.post-toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-toc li {
+  margin: 0.35rem 0;
+  padding-left: calc((var(--toc-level) - 1) * 0.75rem);
+  line-height: 1.4;
+}
+
+.post-toc a {
+  color: #555;
+  overflow-wrap: anywhere;
+}
+
+.post-toc a:hover,
+.post-toc a:focus {
+  color: #0085a1;
+}
+
+.blog-post h1[id], .blog-post h2[id], .blog-post h3[id],
+.blog-post h4[id], .blog-post h5[id], .blog-post h6[id] {
+  scroll-margin-top: 90px;
+}
+
+@media (min-width: 1400px) {
+  .post-toc {
+    position: fixed;
+    top: 100px;
+    left: max(15px, calc((100vw - 1320px) / 2));
+    width: 220px;
+    max-height: calc(100vh - 120px);
+    padding: 0;
+    z-index: 10;
+  }
+
+  .post-toc nav {
+    max-height: calc(100vh - 190px);
+  }
+}

@@ -4,6 +4,16 @@ layout: base
 
 {% include header.html type="post" %}
 
+<link rel="stylesheet" href="{{ '/assets/css/post-toc.css' | relative_url }}">
+<aside class="post-toc" id="post-toc" aria-label="文章目录" hidden>
+  <details open>
+    <summary>文章目录</summary>
+    <nav aria-label="文章章节">
+      <ol id="post-toc-list"></ol>
+    </nav>
+  </details>
+</aside>
+
 <main class="{% if page.full-width %} container-fluid {% else %} container-md {% endif %}">
   <div class="row">
     <div class="{% if page.full-width %} col {% else %} col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 {% endif %}">
@@ -86,3 +96,4 @@ layout: base
     </div>
   </div>
 </main>
+<script defer src="{{ '/assets/js/post-toc.js' | relative_url }}"></script>
